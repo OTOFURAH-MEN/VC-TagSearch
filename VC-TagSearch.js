@@ -15,19 +15,15 @@
 
 (function() {
     'use strict';
-
-    // 検索フォームを追加する関数
+    //定義部
     function addTagSearch() {
         var header = document.getElementsByClassName(
             'Header_inner__BVnm6'
         )[0];
 
-        // ヘッダーが存在しない場合は終了
         if (!header) return;
-
-        // すでにフォームが存在する場合は終了
         if (document.getElementById('tag_search_form')) return;
-
+    //本体
         var html = `
             <form id="tag_search_form" class="tag-search-form">
                 <div class="tag-search-group">
@@ -85,7 +81,7 @@
             }
 `;
 
-        // ヘッダーの末尾に挿入
+        //挿入部
         header.insertAdjacentHTML('beforeend', html);
         if (!document.getElementById('tag_search_style')) {
             var css = document.createElement('style');
@@ -94,10 +90,8 @@
             document.head.appendChild(css);
         }
 
-        // 追加したフォームを取得
+        //検索処理部
         var form = document.getElementById('tag_search_form');
-
-        // 検索処理
         form.addEventListener('submit', function(event) {
             event.preventDefault();
             var name = document.getElementById('tag_search').value.trim();
@@ -110,7 +104,7 @@
         });
     }
 
-    // DOMの変更を監視
+    //これ入れないとダメっぽい。
     var observer = new MutationObserver(function() {
         addTagSearch();
     });
