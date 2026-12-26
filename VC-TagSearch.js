@@ -1,5 +1,6 @@
 // ==UserScript==
 // @name         VC TagSearch
+// @name:ja      VC TagSearch
 // @namespace    https://github.com/OTOFURAH-MEN
 // @version      1.0
 // @description  Add post search for VOISING CONNECT.
