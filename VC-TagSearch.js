@@ -8,9 +8,10 @@
 // @license      MIT
 // @author       OTOFURAH-MEN
 // @match        https://www.connect.voising-official.com/*
-// @icon         none
 // @grant        none
 // @supportURL   https://github.com/OTOFURAH-MEN/VC-TagSearch/issues
+// @updateURL    https://update.greasyfork.org/scripts/613011/VC%20TagSearch.meta.js
+// @downloadURL  https://update.greasyfork.org/scripts/613011/VC%20TagSearch.user.js
 // ==/UserScript==
 
 
