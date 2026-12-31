@@ -2,7 +2,7 @@
 // @name         VC TagSearch
 // @name:ja      VC TagSearch
 // @namespace    https://github.com/OTOFURAH-MEN
-// @version      1.0
+// @version      1.0.1
 // @description  Add post search for VOISING CONNECT.
 // @description:ja  VOISING CONNECTに投稿をタグで検索する機能を追加します。
 // @license      MIT
@@ -29,7 +29,7 @@
         var html = `
             <form id="tag_search_form" class="tag-search-form">
                 <div class="tag-search-group">
-                <span class="tag-search-prefix">#</span>
+                <span class="tag-search-prefix"><strong>#</strong></span>
                     <input type="text"
                            class="form-control"
                            id="tag_search"
@@ -66,7 +66,7 @@
 
             .tag-search-group input {
                 height: 35px;
-                width: 180px;
+                width: 280px;
                 padding: 5px;
                 border: 1px solid #ccc;
                 border-radius: 5px;
